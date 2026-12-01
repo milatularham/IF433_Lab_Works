@@ -36,4 +36,13 @@ fun main() {
                     "(Lev: ${it.leverage}x)"
         }
 
+
+    val worstPerformersString = losingTrades
+        .sortedBy { it.roe }
+        .map {
+            "LOSS [${it.pair} - ${it.position}]: " +
+                    "${String.format(java.util.Locale.US, "%+.1f", it.roe)}% ROE " +
+                    "(Lev: ${it.leverage}x)"
+        }
+
 }
