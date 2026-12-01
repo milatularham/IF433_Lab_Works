@@ -1,0 +1,16 @@
+package oop_156039_MilatulArham.week09
+
+fun main() {
+
+    val tradeHistory = listOf(
+        TradeLog("BTCUSDT", "LONG", 20, 15.5, "CLOSED"),
+        TradeLog("ETHUSDT", "SHORT", 10, -5.2, "CLOSED"),
+        TradeLog("BTCUSDT", "SHORT", 15, 8.7, "CLOSED"),
+        TradeLog("ETHUSDT", "LONG", 10, -12.5, "CLOSED"),
+        TradeLog("SOLUSDT", "LONG", 5, 6.3, "CLOSED"),
+        TradeLog("BTCUSDT", "LONG", 20, 0.0, "CLOSED"),
+        TradeLog("SOLUSDT", "SHORT", 10, 3.8, "OPEN"),
+        TradeLog("ETHUSDT", "LONG", 15, -2.5, "OPEN")
+    )
+
+}
