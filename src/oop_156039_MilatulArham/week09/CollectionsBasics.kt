@@ -23,13 +23,13 @@ fun main() {
     println("Active Users: $activeUsers")
 
 
-    )
 
     println("\n === TEST MAP === ")
     val studentGrades = mapOf(
         "Alice" to "A",
         "Bob" to "B",
         "Charlie" to "A"
+    )
 
                 println("Nilai Bob: ${studentGrades["Bob"]}")
 
