@@ -13,4 +13,8 @@ fun main() {
         TradeLog("ETHUSDT", "LONG", 15, -2.5, "OPEN")
     )
 
+    val closedTrades = tradeHistory.filter {
+        it.status == "CLOSED"
+    }
+
 }
