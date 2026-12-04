@@ -14,4 +14,16 @@ fun main() {
         coinRepo.getAll()
     )
 
+    println("===== CRYPTO WALLET DASHBOARD =====")
+
+    println("Status: ${response.status}")
+
+    println("\nDaftar Cryptocurrency:")
+
+    response.data.forEach { coin ->
+        println("Coin: ${coin.name}")
+        println("Balance: ${coin.balance}")
+        println("-------------------------")
+    }
+
 }
