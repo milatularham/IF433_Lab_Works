@@ -22,4 +22,11 @@ class WalletRepository<T> {
                     it.name.contains(keyword, ignoreCase = true)
         }
     }
+
+    fun searchByName(keyword: String): List<T> {
+        return items.filter {
+            it is NamedEntity &&
+                    it.name.contains(keyword, ignoreCase = true)
+        }
+    }
 }
