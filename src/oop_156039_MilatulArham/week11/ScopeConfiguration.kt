@@ -1,6 +1,6 @@
 package oop_156039_MilatulArham.week11
 
-data class User(val name: String ="", var age: Int = 0)
+data class User(var name: String ="", var age: Int = 0)
 
 fun main() {
     println(" === TEST APPLY === ")
@@ -16,5 +16,15 @@ fun main() {
         println("Log Sebelum ditambah: $it")
     }.add(4)
         println("Setelah ditambah: $numbers")
+
+    println("\n === TEST WITH === ")
+    with(user) {
+        println("User Detail -> Nama: $name, Umur: $age")
+    }
+
+    println("\n === TEST WITH === ")
+    with(user) {
+        println("User Detail -> Nama: $name, Umur: $age")
+    }
 }
 
