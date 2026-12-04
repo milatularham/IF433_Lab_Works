@@ -6,5 +6,5 @@ fun main() {
     val stringBox = Box("Generics in Kotlin")
 
     println("Isi intBox: ${intBox.value}")
-    printn("Isi stringBox: ${stringBox.value}")
+    println("Isi stringBox: ${stringBox.value}")
 }
