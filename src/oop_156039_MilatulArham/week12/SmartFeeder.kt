@@ -23,4 +23,20 @@ fun dispenseKibble(
 
 fun main() {
     var currentKibbleStock = 50
+
+    println("=== JADWAL MAKAN PAGI ===")
+
+    try {
+        currentKibbleStock = dispenseKibble(
+            requestedGram = 80,
+            availableGram = currentKibbleStock,
+            isJammed = false
+        )
+    } catch (e: DispenserJamException) {
+        println("Error Dispenser: ${e.message}")
+    } catch (e: FoodEmptyException) {
+        println("Error Stok Makanan: ${e.message}")
+    } catch (e: Exception) {
+        println("Terjadi kesalahan: ${e.message}")
+    }
 }
