@@ -26,4 +26,18 @@ fun main() {
         println("-------------------------")
     }
 
+    val txRepo = WalletRepository<Transaction>()
+
+    txRepo.add(Transaction("TRX001", 500000.0))
+    txRepo.add(Transaction("TRX002", 250000.0))
+    txRepo.add(Transaction("TRX003", 750000.0))
+
+    println("\n===== TRANSACTION HISTORY =====")
+
+    txRepo.getAll().forEach { transaction ->
+        println("Transaction ID: ${transaction.id}")
+        println("Amount: Rp ${transaction.amount}")
+        println("-------------------------")
+    }
+
 }
