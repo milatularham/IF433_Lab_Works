@@ -8,5 +8,5 @@ fun main() {
         println("Nama terdeteksi: $it")
         it.length
     }
-        println("Panjang nama: $Length")
+        println("Panjang nama: $length")
     }
